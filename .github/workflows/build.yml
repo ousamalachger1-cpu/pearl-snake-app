@@ -17,6 +17,8 @@ jobs:
         run: npm install
       - name: Add Android platform
         run: npx cap add android
+      - name: Generate icon
+        run: npx --yes @capacitor/assets generate --android --iconBackgroundColor '#1B1640' --iconBackgroundColorDark '#1B1640' --splashBackgroundColor '#1B1640' --splashBackgroundColorDark '#1B1640'
       - name: Sync Capacitor
         run: npx cap sync android
       - name: Build debug APK
